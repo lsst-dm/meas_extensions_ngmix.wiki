@@ -1,1 +1,1 @@
-Welcome to the meas_extensions_ngmix wiki!
+- The [data model](https://github.com/lsst-dm/meas_extensions_ngmix/wiki/Data-Model-for-Metacalibration-Outputs) for metacalibration outputs
