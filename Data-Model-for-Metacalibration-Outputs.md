@@ -59,5 +59,7 @@
 | mcal_gauss_flux_err_i_1p  | >f8    | nJy       | error on flux in i band for gauss fit, shear +g1 |
 | mcal_gauss_flux_z_1p      | >f8    | nJy       | flux in z band for gauss fit, shear +g1 |
 | mcal_gauss_flux_err_z_1p  | >f8    | nJy       | error on flux in z band for gauss fit, shear +g1 |
-| repeated for shears `+g2,-g1,-g2` |  |           |      |
+| repeated for shears +g2   |        |           |      |
+| repeated for shears -g1   |        |           |      |
+| repeated for shears -g2   |        |           |      |
 | footprint                 | > i4   | -         |  ?   |
