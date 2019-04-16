@@ -32,12 +32,12 @@
 | mcal_gauss_g2_err         | >f8    | -         | error in g2 for gauss fit, unsheared |
 | mcal_gauss_T              | >f8    | arcsec^2  | T=<x^2> + <y^2> for gauss fit, unsheared |
 | mcal_gauss_T_err          | >f8    | arcsec^2  | error on T, unsheared |
-| mcal_gauss_flux_r         | >f8    | nJy       | flux in r band for gauss fit, unsheared |
-| mcal_gauss_flux_err_r     | >f8    | nJy       | error on flux in r band for gauss fit, unsheared |
-| mcal_gauss_flux_i         | >f8    | nJy       | flux in i band for gauss fit, unsheared |
-| mcal_gauss_flux_err_i     | >f8    | nJy       | error on flux in i band for gauss fit, unsheared |
-| mcal_gauss_flux_z         | >f8    | nJy       | flux in z band for gauss fit, unsheared |
-| mcal_gauss_flux_err_z     | >f8    | nJy       | error on flux in z band for gauss fit, unsheared |
+| mcal_gauss_flux_r         | >f8    | counts    | flux in r band for gauss fit, unsheared |
+| mcal_gauss_flux_err_r     | >f8    | counts    | error on flux in r band for gauss fit, unsheared |
+| mcal_gauss_flux_i         | >f8    | counts    | flux in i band for gauss fit, unsheared |
+| mcal_gauss_flux_err_i     | >f8    | counts    | error on flux in i band for gauss fit, unsheared |
+| mcal_gauss_flux_z         | >f8    | counts    | flux in z band for gauss fit, unsheared |
+| mcal_gauss_flux_err_z     | >f8    | counts    | error on flux in z band for gauss fit, unsheared |
 | mcal_gauss_flags_1p       | >i4    | -         | flags for gauss fit to all bands and epochs, shear +g1 |
 | mcal_gauss_nfev_1p        | >i4    | -         | number of evaluations of likelihood, shear +g1 |
 | mcal_gauss_chi2per_1p     | >f8    | -         | chi^2/degree of freedom of fit, shear +g1 |
@@ -53,12 +53,12 @@
 | mcal_gauss_g2_err_1p      | >f8    | -         | error in g2 for gauss fit, shear +g1 |
 | mcal_gauss_T_1p           | >f8    | arcsec^2  | T=<x^2> + <y^2> for gauss fit, shear +g1 |
 | mcal_gauss_T_err_1p       | >f8    | arcsec^2  | error on T, shear +g1 |
-| mcal_gauss_flux_r_1p      | >f8    | nJy       | flux in r band for gauss fit, shear +g1 |
-| mcal_gauss_flux_err_r_1p  | >f8    | nJy       | error on flux in r band for gauss fit, shear +g1 |
-| mcal_gauss_flux_i_1p      | >f8    | nJy       | flux in i band for gauss fit, shear +g1 |
-| mcal_gauss_flux_err_i_1p  | >f8    | nJy       | error on flux in i band for gauss fit, shear +g1 |
-| mcal_gauss_flux_z_1p      | >f8    | nJy       | flux in z band for gauss fit, shear +g1 |
-| mcal_gauss_flux_err_z_1p  | >f8    | nJy       | error on flux in z band for gauss fit, shear +g1 |
+| mcal_gauss_flux_r_1p      | >f8    | counts    | flux in r band for gauss fit, shear +g1 |
+| mcal_gauss_flux_err_r_1p  | >f8    | counts    | error on flux in r band for gauss fit, shear +g1 |
+| mcal_gauss_flux_i_1p      | >f8    | counts    | flux in i band for gauss fit, shear +g1 |
+| mcal_gauss_flux_err_i_1p  | >f8    | counts    | error on flux in i band for gauss fit, shear +g1 |
+| mcal_gauss_flux_z_1p      | >f8    | counts    | flux in z band for gauss fit, shear +g1 |
+| mcal_gauss_flux_err_z_1p  | >f8    | counts    | error on flux in z band for gauss fit, shear +g1 |
 | repeated for shear +g2    |        |           |      |
 | repeated for shear -g1    |        |           |      |
 | repeated for shear -g2    |        |           |      |
