@@ -17,4 +17,25 @@
 | mcal_psf_r_g2             | >f8    | -         | g2 for r band psf fit |
 | mcal_psf_r_T              | >f8    | arcsec^2  | T=<x^2> + <y^2> for r band PSF fit |
 | repeated for i and z bands| -      | -         | - |
+| mcal_gauss_flags          | >i4    | -         | flags for gauss fit to all bands and epochs, unsheared |
+| mcal_gauss_nfev           | >i4    | -         | number of evaluations of likelihood |
+| mcal_gauss_chi2per        | >f8    | -         | chi^2/degree of freedom of fit |
+| mcal_gauss_dof            | >i4    | -         | number of degrees of freedom |
+| mcal_gauss_s2n            | >f8    | -         | signal-to-noise ratio of gauss fit, unsheared |
+| mcal_gauss_row            | >f8    | arcsec    | v offset from canonical center for gauss fit, unsheared |
+| mcal_gauss_row_err        | >f8    | arcsec    | error in v offset |
+| mcal_gauss_col            | >f8    | arcsec    | u offset from canonical center for gauss fit, unsheared |
+| mcal_gauss_col_err        | >f8    | arcsec    | error in u offset |
+| mcal_gauss_g1             | >f8    | -         | g1 for gauss fit, unsheared |
+| mcal_gauss_g1_err         | >f8    | -         | error in g1 for gauss fit |
+| mcal_gauss_g2             | >f8    | -         | g2 for gauss fit, unsheared |
+| mcal_gauss_g2_err         | >f8    | -         | error in g2 for gauss fit |
+| mcal_gauss_T              | >f8    | arcsec^2  | T=<x^2> + <y^2> for gauss fit, unsheared |
+| mcal_gauss_T_err          | >f8    | arcsec^2  | error on T |
+| mcal_gauss_flux_r         | >f8    | nJy       | flux in r band for gauss fit, unsheared |
+| mcal_gauss_flux_err_r     | >f8    | nJy       | error on flux in r band for gauss fit
+| mcal_gauss_flux_i         | >f8    | nJy       | flux in i band for gauss fit, unsheared |
+| mcal_gauss_flux_err_i     | >f8    | nJy       | error on flux in i band for gauss fit |
+| mcal_gauss_flux_z         | >f8    | nJy       | flux in z band for gauss fit, unsheared |
+| mcal_gauss_flux_err_z     | >f8    | nJy       | error on flux in z band for gauss fit |
 
