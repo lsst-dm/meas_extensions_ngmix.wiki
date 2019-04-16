@@ -38,4 +38,24 @@
 | mcal_gauss_flux_err_i     | >f8    | nJy       | error on flux in i band for gauss fit |
 | mcal_gauss_flux_z         | >f8    | nJy       | flux in z band for gauss fit, unsheared |
 | mcal_gauss_flux_err_z     | >f8    | nJy       | error on flux in z band for gauss fit |
-
+| mcal_gauss_flags_1p       | >i4    | | |
+| mcal_gauss_nfev_1p        | >i4    | | |
+| mcal_gauss_chi2per_1p     | >f8    | | |
+| mcal_gauss_dof_1p         | >i4    | | |
+| mcal_gauss_s2n_1p         | >f8    | | |
+| mcal_gauss_row_1p         | >f8    | | |
+| mcal_gauss_row_err_1p     | >f8    | | |
+| mcal_gauss_col_1p         | >f8    | | |
+| mcal_gauss_col_err_1p     | >f8    | | |
+| mcal_gauss_g1_1p          | >f8    | | |
+| mcal_gauss_g1_err_1p      | >f8    | | |
+| mcal_gauss_g2_1p          | >f8    | | |
+| mcal_gauss_g2_err_1p      | >f8    | | |
+| mcal_gauss_T_1p           | >f8    | | |
+| mcal_gauss_T_err_1p       | >f8    | | |
+| mcal_gauss_flux_r_1p      | >f8    | | |
+| mcal_gauss_flux_err_r_1p  | >f8    | | |
+| mcal_gauss_flux_i_1p      | >f8    | | |
+| mcal_gauss_flux_err_i_1p  | >f8    | | |
+| mcal_gauss_flux_z_1p      | >f8    | | |
+| mcal_gauss_flux_err_z_1p  | >f8    | | |
