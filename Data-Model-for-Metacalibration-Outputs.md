@@ -4,7 +4,7 @@
 | coord_ra                  | >f8    | degrees   | ra  |
 | coord_dec                 | >f8    | degrees   | dec  |
 | parent                    | >i8    | -         | id of parent |
-| mcal_flags                | >i4    | -         | flags for metacal processing |
+| [mcal_flags](https://github.com/lsst-dm/meas_extensions_ngmix/blob/master/python/lsst/meas/extensions/ngmix/procflags.py)                | >i4    | -         | flags for metacal processing |
 | mcal_stamp_size           | >i4    | pixels    | size of each dimension of postage stamp |
 | mcal_psf_flags            | >i4    | -         | flags for psf fitting |
 | mcal_psf_g1_mean          | >f8    | -         | mean g1 of the psf, over all bands and epochs |
